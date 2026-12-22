@@ -1,0 +1,218 @@
+<!DOCTYPE html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>아이 여행 상비약 나이별 용량 by 찐약사</title><meta name="claude:search" content="아이 여행 상비약 나이별, 몸무게별 용량 안내 페이지. 나이를 고르고 몸무게를 넣으면 약마다 한 번 용량이 나오고, 사진으로 저장할 수 있다. 제품 사진이 있는 초록색 모바일 화면."><meta name="description" content="나이와 몸무게를 넣으면 상비약 용량이 바로 나와요."><meta name="theme-color" content="#06524C">
+<meta property="og:title" content="아이 여행 상비약, 몇 살부터 얼마나?"><meta property="og:description" content="나이와 몸무게를 넣으면 용량이 나와요. by 찐약사"><meta property="og:image" content="https://zzinyaksa.github.io/travel/og.jpg"><meta property="og:url" content="https://zzinyaksa.github.io/travel/"><meta property="og:type" content="website">
+<link rel="icon" href="data:,"><link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/pretendard@1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<style>/* 여행 상비약 정리본 (6분류 × 대표 제품 1개): 청록 = 먹여도 되는 나이·용량, 산호 = 안 되는 것·병원 먼저 */
+:root{--bg:#EEF5F5;--card:#fff;--ink:#14302F;--sub:#55706F;--line:#D5E4E3;--teal:#00796C;--deep:#06524C;--mint:#D6F3EE;--coral:#CF3A27;--blush:#FDEBE7;--sun:#FFE08A}
+*{box-sizing:border-box}
+html{background:var(--bg);color-scheme:light;scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 17px/1.55 "Pretendard Variable",Pretendard,"Apple SD Gothic Neo","Noto Sans KR",system-ui,sans-serif;word-break:keep-all;overflow-wrap:anywhere}
+main{max-width:560px;margin:0 auto}
+h1,h2,h3,p,ul,dl,dd{margin:0;padding:0}ul{list-style:none}b{font-weight:700}
+:focus-visible{outline:3px solid var(--teal);outline-offset:2px}
+.hero{background:var(--deep);color:#fff;padding:36px 22px 26px}
+.hero .by{font-size:14px;font-weight:600;color:#9FE3D8}
+.hero h1{font-size:38px;line-height:1.2;font-weight:800;letter-spacing:-.035em;margin-top:8px}
+.hero h1 em{font-style:normal;color:var(--sun)}
+.hero .lead{margin-top:12px;color:#E3F4F1}
+.bar{position:sticky;top:0;z-index:20;background:var(--sun);padding:10px 18px;display:flex;align-items:center;gap:12px;box-shadow:0 2px 10px rgba(6,82,76,.14)}
+.bar label{font-weight:700;flex:none;padding-left:4px}
+.bar select{flex:1;min-width:0;height:46px;border:0;border-radius:10px;color:var(--ink);font-family:inherit;font-weight:700;font-size:18px;line-height:1.2;padding:0 40px 0 14px;-webkit-appearance:none;appearance:none;background:#fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9' fill='none' stroke='%2306524C' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1.5 1.5 7 7l5.5-5.5'/%3E%3C/svg%3E") no-repeat right 15px center}
+section{padding:22px 18px 0}
+h2{font-size:25px;line-height:1.3;font-weight:800;letter-spacing:-.03em;margin:22px 4px 14px}
+/* 사진 여섯 칸 */
+.six{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.six a{background:var(--card);border-radius:18px;padding:16px 8px 14px;text-align:center;text-decoration:none;color:inherit;display:block}
+.six .ph{height:112px;display:grid;place-items:center}
+.ph img{max-width:100%;max-height:100%;width:auto;height:auto;display:block}
+.six .ph img{max-width:140px;max-height:112px}
+.six .k{display:block;font-size:20px;font-weight:800;letter-spacing:-.03em;margin-top:10px;line-height:1.3}
+.go{display:block;font-size:16px;font-weight:700;color:var(--teal);line-height:1.4}
+.go.on{font-size:21px;font-weight:800;letter-spacing:-.02em;line-height:1.3}
+.go.no{color:var(--coral)}
+.btn{display:block;width:100%;min-height:54px;margin-top:12px;border:0;border-radius:14px;background:var(--teal);color:#fff;font-family:inherit;font-weight:700;font-size:18px;line-height:1.3;padding:12px;cursor:pointer}
+.btn:active{background:var(--deep)}
+/* 약 카드 */
+.card{background:var(--card);border-radius:22px;padding:26px 20px 18px;margin-top:14px;scroll-margin-top:78px}
+.card .ph{display:grid;place-items:center}.card .ph img{max-height:190px;max-width:min(100%,270px)}
+.card h3{font-size:28px;line-height:1.25;font-weight:800;letter-spacing:-.035em;margin-top:20px}
+.card .nm{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;margin-top:4px;font-size:18px;font-weight:600}
+.card .nm i{font-style:normal;font-weight:700;font-size:15px;color:var(--deep);background:var(--mint);border-radius:8px;padding:2px 9px}
+.mine{display:none;margin-top:16px;border-radius:14px;background:var(--mint);padding:12px 16px;align-items:center;justify-content:space-between;gap:0 12px;flex-wrap:wrap}
+.mine.on{display:flex}.mine span{font-size:16px;font-weight:600}
+.mine strong{font-size:36px;line-height:1.2;font-weight:800;color:var(--deep);letter-spacing:-.03em}
+.mine em{font-style:normal;font-size:15px;color:var(--deep);flex-basis:100%;text-align:right}
+.mine.no{background:var(--blush)}.mine.no strong{font-size:21px;line-height:1.5;color:var(--coral)}
+dl{margin-top:14px}dl div{display:flex;gap:10px;padding:4px 0}
+dt{flex:0 0 64px;color:var(--sub)}dd{flex:1;font-weight:600}
+.care{margin-top:10px;padding-top:12px;border-top:1px solid var(--line)}.care b{color:var(--coral)}
+details{margin-top:12px;border-top:1px solid var(--line)}
+summary{min-height:48px;display:flex;align-items:center;justify-content:space-between;font-size:16px;font-weight:600;color:var(--teal);cursor:pointer;list-style:none}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"";width:9px;height:9px;border:solid currentColor;border-width:0 2px 2px 0;transform:rotate(45deg);margin:-4px 5px 0}
+details[open] summary::after{transform:rotate(225deg);margin-top:4px}
+table{width:100%;border-collapse:collapse;font-variant-numeric:tabular-nums}
+th,td{padding:8px;text-align:left;font-size:16px;border-bottom:1px solid var(--line)}th{font-weight:600}
+td{text-align:right;font-weight:800;color:var(--deep)}td.w{font-weight:400;font-size:15px;color:var(--sub);text-align:left}
+tr.me>*{background:var(--mint)}
+.foot{font-size:14px;color:var(--sub);margin:8px 8px 4px}
+/* 같이 X · 병원 */
+.stop{background:var(--blush);border-radius:22px;padding:22px 20px;margin-top:14px}
+.stop h2{margin:0;color:var(--coral)}
+.stop p{margin-top:10px}
+.mix{display:grid;grid-template-columns:1fr 34px 1fr;align-items:center;margin-top:16px}
+.mix div{background:#fff;border-radius:16px;height:136px;display:flex;align-items:center;justify-content:center;gap:8px;padding:10px;min-width:0}
+.mix div img{min-width:0;max-width:100%;max-height:100%;height:auto;width:auto;object-fit:contain}
+.mix .r img{max-width:46%}
+.mix svg{width:26px;height:26px;justify-self:center;stroke:var(--coral);stroke-width:4;stroke-linecap:round}
+.stop li{position:relative;padding:5px 0 5px 20px}
+.stop li::before{content:"";position:absolute;left:3px;top:15px;width:7px;height:7px;border-radius:50%;background:var(--coral)}
+.stop ul{margin-top:8px}
+.last{background:var(--deep);color:#fff;border-radius:22px;padding:24px 20px;margin-top:14px;font-weight:600}
+footer{padding:22px 22px 56px;font-size:13.5px;line-height:1.6;color:var(--sub)}footer p+p{margin-top:8px}
+.viewer{position:fixed;inset:0;z-index:50;background:#06221F;display:none;flex-direction:column}.viewer.open{display:flex}
+.vbar{display:flex;gap:8px;padding:10px 12px;align-items:center}.vbar span{flex:1;color:#fff;font-size:15px;line-height:1.35}
+.vbar button{min-height:46px;border:0;border-radius:10px;padding:0 18px;font-family:inherit;font-weight:700;font-size:16px;line-height:1;background:#fff;color:var(--ink)}.vbar .save{background:var(--sun)}
+.vscroll{flex:1;overflow:auto}.vscroll img{display:block;width:100%;max-width:560px;margin:0 auto;height:auto}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+/* 12/22 분류 카드 안에 약 여러 개 */
+.six{grid-template-columns:repeat(3,1fr)}.six a{padding:12px 6px 10px}.six .ph{height:84px}.six .ph img{max-width:86px;max-height:84px}.six .k{font-size:18px;margin-top:6px}
+.card h2{margin:0 0 4px;font-size:28px}
+.med{display:grid;grid-template-columns:104px 1fr;gap:16px;padding:18px 0;align-items:start}.med+.med{border-top:1px solid var(--line)}
+.pic{display:flex;flex-direction:column;align-items:center;gap:10px}.pic img{max-width:104px;max-height:122px;width:auto;height:auto;display:block}.pic.two img{max-height:98px}
+.card .tx h3{font-size:19px;line-height:1.35;margin:0;letter-spacing:-.03em}.tx i{display:inline-block;font-style:normal;font-weight:700;font-size:14px;color:var(--deep);background:var(--mint);border-radius:8px;padding:2px 9px;margin:5px 0 6px}
+.tx p{font-weight:600;line-height:1.45}.tx p.how{font-weight:400;color:var(--sub);font-size:16px}
+.tx .mine{margin:4px 0 8px;padding:8px 14px}.tx .mine strong{font-size:30px}.tx .mine.no strong{font-size:18px}.tx .mine span{font-size:15px}.tx .mine em{font-size:14px}
+h4{margin:16px 8px 4px;font-size:16px}h4 span{font-weight:400;color:var(--sub);font-size:14px}
+.mix .r img{max-width:31%}
+.tx .mine strong{white-space:nowrap}.tx .mine strong.lg{font-size:24px}.mix{grid-template-columns:.8fr 30px 1.2fr}
+.ban{position:relative;background:#fff;border-radius:16px;height:150px;margin-top:16px;display:flex;align-items:center;justify-content:center;gap:34px}.ban img{max-height:122px;width:auto;opacity:.55}.ban svg{position:absolute;width:92px;height:92px;stroke:var(--coral);stroke-width:3;stroke-linecap:round}
+/* 몸무게 칸 (12/22) */
+.bar{gap:8px;padding:10px 14px}.bar select{font-size:17px;padding:0 32px 0 12px;background-position:right 12px center}
+.bar .kg{display:flex;align-items:center;background:#fff;border-radius:10px;height:46px;width:112px;padding:0 12px 0 0}.kg input{flex:1;min-width:0;width:100%;border:0;background:none;font:inherit;font-weight:700;font-size:17px;color:var(--ink);padding:0 4px 0 12px;height:46px;text-align:right}.kg input::placeholder{color:var(--sub);font-weight:600}.kg span{font-weight:700}
+.tip{padding:12px 22px 0;font-size:15px;color:var(--sub)}.tip.warn{color:var(--coral);font-weight:700}.tip:empty{display:none}.tip+section{padding-top:14px}
+.tx .mine em.warn{color:var(--coral);font-weight:700}
+/* 1포 용량 (12/22) */
+.tx i.pk{margin-left:6px;background:#EEF1F1;color:var(--ink)}
+.pks{margin-top:8px}.pks span{display:block;font-size:15px;line-height:1.5;color:var(--sub)}.pks b{color:var(--ink);white-space:nowrap}
+.po{list-style:none;flex-basis:100%;width:100%;margin:8px 0 0;padding:8px 0 0;border-top:1px solid rgba(0,121,108,.2)}.po li{display:flex;justify-content:space-between;gap:4px;white-space:nowrap;letter-spacing:-.03em;font-size:14px;line-height:1.6;padding:0;margin:0}.po li::before{content:none}.po b{white-space:nowrap}
+/* 피드백 반영 (12/22) */
+.med.off .how,.med.off .wn{display:none}.wn{color:var(--coral);font-size:15px;line-height:1.5;margin-top:4px;font-weight:600}
+.fv{display:flex;gap:12px;align-items:center;background:var(--blush);border-radius:14px;padding:12px 14px;margin:14px 0 4px}.fv img{width:44px;height:auto;flex:none}.fv p{font-size:15px;line-height:1.5}.fv b{color:var(--coral);display:block}
+.pick{font-size:15px;line-height:1.55;color:var(--sub);padding:0 4px 12px}.hs{display:flex;align-items:center;justify-content:center;min-height:48px;margin-top:12px;border-radius:14px;background:var(--blush);color:var(--coral);font-weight:700;text-decoration:none}
+.six em{display:block;font-style:normal;font-size:13px;font-weight:700;color:var(--coral)}.six em:empty{display:none}#hosp{scroll-margin-top:80px}
+.tx .how.hint{color:var(--ink);font-size:15px;line-height:1.5;margin-bottom:8px}.hint b{color:var(--deep)}
+.save:disabled{opacity:.45}
+</style></head><body>
+<main>
+<header class="hero"><p class="by">찐약사 정리본</p><h1>아이 여행 상비약,<br><em>몇 살부터 얼마나?</em></h1><p class="lead">나이와 몸무게를 넣으면 용량이 나와요.</p></header>
+<div class="bar"><select id="age" aria-label="아이 나이"><option value="">나이를 골라주세요</option><option value="3" data-n="3개월">3개월</option><option value="4" data-n="4~5개월">4~5개월</option><option value="6" data-n="6개월">6개월</option><option value="7" data-n="7~11개월">7~11개월</option><option value="12" data-n="만 1세">만 1세 (12~23개월)</option><option value="24" data-n="만 2세">만 2세 (24~35개월)</option><option value="36" data-n="만 3세">만 3세 (36~47개월)</option><option value="48" data-n="만 4세">만 4세 (48~59개월)</option><option value="60" data-n="만 5세">만 5세 (60~71개월)</option><option value="72" data-n="만 6세">만 6세 (72~83개월)</option><option value="84" data-n="만 7세">만 7세 (84~95개월)</option><option value="96" data-n="만 8세">만 8세 (96~107개월)</option><option value="108" data-n="만 9세">만 9세 (108~119개월)</option><option value="120" data-n="만 10세">만 10세 (120~131개월)</option><option value="132" data-n="만 11세">만 11세 (132~143개월)</option><option value="144" data-n="만 12세">만 12세 (144~155개월)</option></select><label class="kg"><input id="kg" type="text" inputmode="decimal" maxlength="5" placeholder="몸무게" aria-label="아이 몸무게 (kg)" autocomplete="off"><span>kg</span></label></div>
+<p class="tip" id="tip"></p>
+<section><p class="pick">다 챙길 필요는 없어요. 우리 아이에게 필요한 것만 고르고, 눈금 있는 투약병도 하나 챙기세요.</p><div class="six"><a href="#c0"><span class="ph"><img src="i_maxi.webp" width="420" height="465" alt=""></span><span class="k">열</span><em data-t="maxi,champ"></em></a><a href="#c1"><span class="ph"><img src="i_coldpen.webp" width="388" height="544" alt=""></span><span class="k">감기</span><em data-t="coldpen,cof,nose"></em></a><a href="#c2"><span class="ph"><img src="i_aller.webp" width="420" height="472" alt=""></span><span class="k">알레르기</span><em data-t="aller"></em></a><a href="#c3"><span class="ph"><img src="i_baek.webp" width="356" height="541" alt=""></span><span class="k">배탈</span><em data-t="rescue,baek,bena,star"></em></a><a href="#c4"><span class="ph"><img src="i_happy.webp" width="420" height="115" alt=""></span><span class="k">멀미</span><em data-t="happy"></em></a><a href="#c5"><span class="ph"><img src="i_esro.webp" width="420" height="160" alt=""></span><span class="k">상처</span><em data-t="esro,medi,duo,derma"></em></a></div><a class="hs" href="#hosp">병원부터 가야 할 때 보기</a><button class="btn" id="open" type="button">몇 살부터인지 사진으로 저장하기</button></section>
+<section><article class="card" id="c0"><h2>열날 때</h2><div class="fv"><img src="i_coldpen.webp" width="388" height="544" alt="" loading="lazy"><p><b>감기약 먼저 먹였나요?</b> 챔프콜드펜시럽에는 해열제가 들어 있어요. 해열제를 또 먹이지 마세요.</p></div><div class="med" data-med="maxi"><div class="pic"><img src="i_maxi.webp" width="420" height="465" alt="맥시부키즈시럽 포장" loading="lazy"></div><div class="tx">
+<h3>맥시부키즈시럽</h3><i>6개월부터</i><i class="pk">1포 6mL</i><div class="mine" data-mine="maxi"></div><p class="how hint">열이 심하지 않으면 <b>적은 쪽</b>, 고열이면 <b>많은 쪽</b>으로 먹여요.</p><p>감기로 열날 때</p><p class="how">4~6시간 띄우고 하루 4번까지</p><p class="wn">천식이 있거나 앓았던 아이는 먹이지 마세요. 해열진통제에 알레르기가 있던 아이도 안 돼요.</p></div></div><div class="med" data-med="champ"><div class="pic two"><img src="i_champ.webp" width="387" height="541" alt="챔프시럽 포장" loading="lazy"><img src="i_suspen.webp" width="420" height="464" alt="써스펜키즈시럽 포장" loading="lazy"></div><div class="tx">
+<h3>챔프시럽<br>써스펜키즈시럽</h3><i>4개월부터</i><p class="pks"><span>챔프시럽 <b>1포 5mL</b></span><span>써스펜키즈시럽 <b>1포 6mL</b></span></p><div class="mine" data-mine="champ"></div><p>열나거나 아파할 때</p><p class="how">4~6시간 띄우고 하루 5번까지</p></div></div><p class="care">챔프시럽과 써스펜키즈시럽은 같은 성분이라 <b>둘 중 하나만</b> 먹여요.<br>해열제는 나이보다 <b>몸무게가 먼저</b>예요.</p><details><summary>모든 나이 용량 보기</summary><h4>맥시부키즈시럽 <span>한 번 양</span></h4><table data-tb="maxi"><tr data-lo="6" data-hi="12"><th>6~11개월</th><td class="w">7.9~9.9kg</td><td>3~6mL</td></tr><tr data-lo="12" data-hi="24"><th>12~23개월</th><td class="w">10~11.9kg</td><td>4~7mL</td></tr><tr data-lo="24" data-hi="48"><th>만 2~3세</th><td class="w">12~15.9kg</td><td>5~9mL</td></tr><tr data-lo="48" data-hi="72"><th>만 4~5세</th><td class="w">16~20.9kg</td><td>7~12mL</td></tr><tr data-lo="72" data-hi="108"><th>만 6~8세</th><td class="w">21~29.9kg</td><td>9~17mL</td></tr><tr data-lo="108" data-hi="132"><th>만 9~10세</th><td class="w">30~37.9kg</td><td>12.5~22mL</td></tr><tr data-lo="132" data-hi="144"><th>만 11세</th><td class="w">38~42.9kg</td><td>16~25mL</td></tr><tr data-lo="144" data-hi="156"><th>만 12세</th><td class="w">43kg 이상</td><td>18~25mL</td></tr></table><h4>챔프시럽 · 써스펜키즈시럽 <span>한 번 양</span></h4><table data-tb="champ"><tr data-lo="4" data-hi="7"><th>4~6개월</th><td class="w">7~7.9kg</td><td>2.5mL</td></tr><tr data-lo="7" data-hi="24"><th>7~23개월</th><td class="w">8~11.9kg</td><td>3.5mL</td></tr><tr data-lo="24" data-hi="48"><th>만 2~3세</th><td class="w">12~15.9kg</td><td>5mL</td></tr><tr data-lo="48" data-hi="84"><th>만 4~6세</th><td class="w">16~22.9kg</td><td>7.5mL</td></tr><tr data-lo="84" data-hi="108"><th>만 7~8세</th><td class="w">23~29.9kg</td><td>10mL</td></tr><tr data-lo="108" data-hi="132"><th>만 9~10세</th><td class="w">30~37.9kg</td><td>12.5mL</td></tr><tr data-lo="132" data-hi="144"><th>만 11세</th><td class="w">38~42.9kg</td><td>15mL</td></tr><tr data-lo="144" data-hi="156"><th>만 12세</th><td class="w">43kg 이상</td><td>20mL</td></tr></table></details></article><article class="card" id="c1"><h2>감기 기운 있을 때</h2><div class="med" data-med="coldpen"><div class="pic"><img src="i_coldpen.webp" width="388" height="544" alt="챔프콜드펜시럽 포장" loading="lazy"></div><div class="tx">
+<h3>챔프콜드펜시럽</h3><i>만 2세부터</i><i class="pk">1포 5mL</i><div class="mine" data-mine="coldpen"></div><p>종합감기. 콧물, 기침에 열까지</p><p class="how">하루 3번, 식후 30분, 4시간 이상 띄우기</p></div></div><div class="med" data-med="cof"><div class="pic"><img src="i_cof.webp" width="388" height="544" alt="챔프코프액 포장" loading="lazy"></div><div class="tx">
+<h3>챔프코프액</h3><i>만 2세부터</i><i class="pk">1포 5mL</i><div class="mine" data-mine="cof"></div><p>목감기. 기침, 가래</p><p class="how">4시간 이상 띄우고 하루 6번까지</p></div></div><div class="med" data-med="nose"><div class="pic"><img src="i_nose.webp" width="386" height="543" alt="챔프노즈시럽 포장" loading="lazy"></div><div class="tx">
+<h3>챔프노즈시럽</h3><i>만 2세부터</i><i class="pk">1포 5mL</i><div class="mine" data-mine="nose"></div><p>코감기. 콧물, 코막힘</p><p class="how">4~6시간 띄우고 하루 4번까지</p></div></div><p class="care">셋 중 <b>증상에 맞는 하나만</b> 먹여요. 챔프콜드펜시럽에는 해열제가 들어 있어서 <b>해열제와 같이 먹이지 마세요.</b> 독감이나 수두가 의심되면 먼저 진료를 받으세요.</p><details><summary>모든 나이 용량 보기</summary><h4>챔프콜드펜시럽 <span>한 번 양</span></h4><table data-tb="coldpen"><tr data-lo="24" data-hi="36"><th>만 2세</th><td>3.75mL (¾포)</td></tr><tr data-lo="36" data-hi="84"><th>만 3~6세</th><td>1포</td></tr><tr data-lo="84" data-hi="132"><th>만 7~10세</th><td>7.5mL (1½포)</td></tr><tr data-lo="132" data-hi="180"><th>만 11~14세</th><td>2포</td></tr></table><h4>챔프코프액 <span>한 번 양</span></h4><table data-tb="cof"><tr data-lo="24" data-hi="36"><th>만 2세</th><td>4mL</td></tr><tr data-lo="36" data-hi="60"><th>만 3~4세</th><td>5mL (1포)</td></tr><tr data-lo="60" data-hi="96"><th>만 5~7세</th><td>6.5mL</td></tr><tr data-lo="96" data-hi="132"><th>만 8~10세</th><td>10mL (2포)</td></tr><tr data-lo="132" data-hi="180"><th>만 11~14세</th><td>13mL</td></tr></table><h4>챔프노즈시럽 <span>한 번 양</span></h4><table data-tb="nose"><tr data-lo="24" data-hi="72"><th>만 2~5세</th><td class="w">11~21kg</td><td>1포</td></tr><tr data-lo="72" data-hi="144"><th>만 6~11세</th><td class="w">22~43kg</td><td>2포</td></tr><tr data-lo="144" data-hi="216"><th>만 12세 이상</th><td class="w">44kg 이상</td><td>4포</td></tr></table></details></article><article class="card" id="c2"><h2>알레르기 올라올 때</h2><div class="med" data-med="aller"><div class="pic two"><img src="i_aller.webp" width="420" height="472" alt="챔프알러논액 포장" loading="lazy"><img src="i_luggy.webp" width="370" height="542" alt="콜대원러지톡액 포장" loading="lazy"></div><div class="tx">
+<h3>챔프알러논액<br>콜대원러지톡액</h3><i>만 2세부터</i><i class="pk">1포 5mL</i><div class="mine" data-mine="aller"></div><p>두드러기, 가려움, 알레르기 콧물</p><p class="how">하루 1번만</p></div></div><p class="care">같은 성분이라 <b>둘 중 하나만</b> 먹여요. 숨이 차거나 입술, 얼굴이 부으면 <b>바로 119</b>예요. 신장이 안 좋은 아이는 먼저 상의하세요.</p><details><summary>모든 나이 용량 보기</summary><h4>챔프알러논액 · 콜대원러지톡액 <span>하루 양</span></h4><table data-tb="aller"><tr data-lo="24" data-hi="144"><th>만 2~11세</th><td class="w">30kg 이상은 2포</td><td>1포</td></tr><tr data-lo="144" data-hi="216"><th>만 12세 이상</th><td class="w"></td><td>2포</td></tr></table></details></article><article class="card" id="c3"><h2>배탈, 설사할 때</h2><div class="med" data-med="rescue"><div class="pic"><img src="i_water.webp" width="304" height="542" alt="경구수액 포장" loading="lazy"></div><div class="tx">
+<h3>경구수액</h3><i>설사하면 먼저</i><p>설사로 물이 빠질 때</p><p class="how">조금씩 자주. 양은 포장에 적힌 대로</p></div></div><div class="med" data-med="baek"><div class="pic"><img src="i_baek.webp" width="356" height="541" alt="백초시럽플러스 포장" loading="lazy"></div><div class="tx">
+<h3>백초시럽플러스</h3><i>만 1세부터</i><i class="pk">1포 5mL</i><div class="mine" data-mine="baek"></div><p>물갈이로 변이 묽을 때, 체했을 때</p><p class="how">하루 3번, 식후, 4시간 이상 띄우기</p></div></div><div class="med" data-med="bena"><div class="pic"><img src="i_bena.webp" width="411" height="544" alt="베나치오키즈액 포장" loading="lazy"></div><div class="tx">
+<h3>베나치오키즈액</h3><i>만 1세부터</i><i class="pk">1포 10mL</i><div class="mine" data-mine="bena"></div><p>많이 먹어 더부룩할 때</p><p class="how">하루 3번, 4시간 이상 띄우기</p></div></div><div class="med" data-med="star"><div class="pic"><img src="i_seolmeom.webp" width="420" height="314" alt="설멈츄정 포장" loading="lazy"></div><div class="tx">
+<h3>설멈츄정</h3><i>만 3세부터</i><div class="mine" data-mine="star"></div><p>설사가 안 멎을 때 (지사제)</p><p class="how">4시간 이상 띄우기, 씹거나 녹여서</p><p class="wn">어린이는 먹이기 전에 의사나 약사와 먼저 상의하세요. 3일 넘게 먹이지 마세요.</p></div></div><p class="care"><b>열이 나거나, 변에 피가 섞이거나, 물설사가 심하면</b> 지사제를 먹이지 말고 병원부터 가세요.</p><details><summary>모든 나이 용량 보기</summary><h4>백초시럽플러스 <span>한 번 양</span></h4><table data-tb="baek"><tr data-lo="12" data-hi="36"><th>만 1~2세</th><td>2mL</td></tr><tr data-lo="36" data-hi="60"><th>만 3~4세</th><td>2.5mL</td></tr><tr data-lo="60" data-hi="96"><th>만 5~7세</th><td>3.5mL</td></tr><tr data-lo="96" data-hi="132"><th>만 8~10세</th><td>5mL</td></tr><tr data-lo="132" data-hi="180"><th>만 11~14세</th><td>6.5mL</td></tr></table><h4>베나치오키즈액 <span>한 번 양</span></h4><table data-tb="bena"><tr data-lo="12" data-hi="36"><th>만 1~2세</th><td>6mL</td></tr><tr data-lo="36" data-hi="60"><th>만 3~4세</th><td>7.5mL</td></tr><tr data-lo="60" data-hi="96"><th>만 5~7세</th><td>10mL (1포)</td></tr><tr data-lo="96" data-hi="132"><th>만 8~10세</th><td>15mL (1½포)</td></tr><tr data-lo="132" data-hi="180"><th>만 11~14세</th><td>20mL (2포)</td></tr></table><h4>설멈츄정 <span>한 번 양</span></h4><table data-tb="star"><tr data-lo="36" data-hi="60"><th>만 3~4세</th><td class="w">하루 3번</td><td>½정</td></tr><tr data-lo="60" data-hi="96"><th>만 5~7세</th><td class="w">하루 2번</td><td>1정</td></tr><tr data-lo="96" data-hi="132"><th>만 8~10세</th><td class="w">하루 3번</td><td>1정</td></tr><tr data-lo="132" data-hi="180"><th>만 11~14세</th><td class="w">하루 2번</td><td>2정</td></tr></table></details></article><article class="card" id="c4"><h2>멀미할 때</h2><div class="med" data-med="happy"><div class="pic"><img src="i_happy.webp" width="420" height="115" alt="해피트립액 포장" loading="lazy"></div><div class="tx">
+<h3>해피트립액</h3><i>만 3세부터</i><i class="pk">1포 6mL</i><div class="mine" data-mine="happy"></div><p>차, 배, 비행기 타기 전</p><p class="how">타기 30분 전. 더 먹일 땐 4시간 이상 띄우고 하루 3번까지</p></div></div><p class="care"><b>해열제, 감기약, 알레르기약과 같이 먹이지 마세요.</b></p><details><summary>모든 나이 용량 보기</summary><h4>해피트립액 <span>한 번 양</span></h4><table data-tb="happy"><tr data-lo="36" data-hi="84"><th>만 3~6세</th><td>4mL (⅔포)</td></tr><tr data-lo="84" data-hi="132"><th>만 7~10세</th><td>1포</td></tr><tr data-lo="132" data-hi="180"><th>만 11~14세</th><td>8mL (1⅓포)</td></tr></table></details></article><article class="card" id="c5"><h2>다치거나 물렸을 때</h2><div class="med" data-med="esro"><div class="pic"><img src="i_esro.webp" width="420" height="160" alt="에스로반연고 포장" loading="lazy"></div><div class="tx">
+<h3>에스로반연고</h3><i>바르는 약</i><p>상처가 덧났을 때</p><p class="how">먼저 씻고, 하루 2~3번 얇게</p><p class="wn">신장질환이 있는 아이는 바르지 마세요.</p></div></div><div class="med" data-med="medi"><div class="pic"><img src="i_medi.webp" width="364" height="539" alt="메디폼 포장" loading="lazy"></div><div class="tx">
+<h3>메디폼</h3><i>붙이는 밴드</i><p>진물이 많은 상처</p><p class="how">씻고 말린 뒤 붙이기</p></div></div><div class="med" data-med="duo"><div class="pic"><img src="i_duo.webp" width="420" height="409" alt="듀오덤 엑스트라씬 포장" loading="lazy"></div><div class="tx">
+<h3>듀오덤 엑스트라씬</h3><i>붙이는 밴드</i><p>진물이 적은 상처</p><p class="how">연고 바른 곳에는 붙이지 않기</p></div></div><div class="med" data-med="derma"><div class="pic"><img src="i_derma.webp" width="420" height="201" alt="더마큐연고 포장" loading="lazy"></div><div class="tx">
+<h3>더마큐연고</h3><i>바르는 약</i><p>벌레 물려 붓고 가려울 때</p><p class="how">하루 2~3번</p></div></div><p class="care">더마큐연고에는 스테로이드가 들어 있어요. <b>곪은 데, 수두, 얼굴 넓은 곳에는 바르지 마세요.</b></p></article></section>
+<section><div class="stop"><h2>이제 아이에게 먹이지 마세요</h2><div class="ban"><img src="i_x_potagel.webp" width="373" height="540" alt="포타겔현탁액" loading="lazy"><img src="i_x_starbic.webp" width="263" height="542" alt="스타빅현탁액" loading="lazy"><svg viewBox="0 0 26 26" role="img" aria-label="아이에게 먹이면 안 돼요"><path d="M5 5l16 16M21 5L5 21"/></svg></div><p><b>포타겔현탁액, 스타빅현탁액</b>은 집에 남아 있어도 아이에게 먹이지 마세요. 2026년 7월에 바뀌었어요. 해로워서가 아니라 아이 안전성 자료가 부족해서예요.</p></div>
+<div class="stop"><h2>같이 먹이지 마세요</h2>
+<div class="mix"><div><img src="i_coldpen.webp" width="388" height="544" alt="" loading="lazy"></div><svg viewBox="0 0 26 26" role="img" aria-label="같이 먹이면 안 돼요"><path d="M5 5l16 16M21 5L5 21"/></svg><div class="r"><img src="i_maxi.webp" width="420" height="465" alt="" loading="lazy"><img src="i_champ.webp" width="387" height="541" alt="" loading="lazy"><img src="i_suspen.webp" width="420" height="464" alt="" loading="lazy"></div></div>
+<p><b>챔프콜드펜시럽</b>과 해열제. 챔프콜드펜시럽에 이미 해열제가 들어 있어요.</p>
+<div class="mix"><div><img src="i_happy.webp" width="420" height="115" alt="" loading="lazy"></div><svg viewBox="0 0 26 26" role="img" aria-label="같이 먹이면 안 돼요"><path d="M5 5l16 16M21 5L5 21"/></svg><div class="r"><img src="i_champ.webp" width="387" height="541" alt="" loading="lazy"><img src="i_nose.webp" width="386" height="543" alt="" loading="lazy"><img src="i_aller.webp" width="420" height="472" alt="" loading="lazy"></div></div>
+<p><b>해피트립액</b>과 해열제, 감기약, 알레르기약.</p>
+<div class="mix"><div class="r"><img src="i_coldpen.webp" width="388" height="544" alt="" loading="lazy"><img src="i_cof.webp" width="388" height="544" alt="" loading="lazy"><img src="i_nose.webp" width="386" height="543" alt="" loading="lazy"></div><svg viewBox="0 0 26 26" role="img" aria-label="같이 먹이면 안 돼요"><path d="M5 5l16 16M21 5L5 21"/></svg><div class="r"><img src="i_aller.webp" width="420" height="472" alt="" loading="lazy"><img src="i_luggy.webp" width="370" height="542" alt="" loading="lazy"></div></div>
+<p><b>감기약</b>과 알레르기약. 감기약끼리도 같이 먹이지 않아요.</p>
+<p>이미 하나 먹였는데 다른 약이 필요하면 약사나 의사에게 먼저 물어보세요.</p></div>
+<div class="stop" id="hosp"><h2>이럴 땐 약보다 병원</h2><ul><li>열이 3일 넘게 갈 때</li><li>축 처져 있을 때</li><li>소변이 확 줄었을 때</li><li>계속 토하거나 변에 피가 보일 때</li><li>숨이 차거나 얼굴이 부으면 바로 119 (해외에서는 그 나라 응급번호)</li></ul></div>
+<div class="last">찐약사 팔로우하시고 아이 건강정보 받아가세요! @zzin__yaksa</div></section>
+<footer><p>약의 나이와 용량은 약학정보원(health.kr) 허가사항 기준이에요. 2026년 12월 22일 확인. 광고나 협찬이 아니에요.</p>
+<p>허가사항과 포장은 바뀔 수 있으니 먹이기 전에 포장의 나이와 용량을 한 번 더 확인하세요. 1포 용량은 사진 속 포장 기준이고, 같은 약도 포장에 따라 다를 수 있어요. 지병이 있거나 다른 약을 먹는 아이는 의사나 약사와 먼저 상의하세요.</p></footer>
+</main>
+<div class="viewer" id="viewer" role="dialog" aria-modal="true" aria-label="저장용 사진"><div class="vbar"><span id="vmsg"></span><button class="save" id="vsave" type="button">저장</button><button id="vclose" type="button">닫기</button></div><div class="vscroll"><img id="vimg" alt=""></div></div>
+<script type="application/json" id="meds">[{"id": "maxi", "n": "6개월부터", "d": ["3~6mL", "4~7mL", "5~9mL", "7~12mL", "9~17mL", "12.5~22mL", "16~25mL", "18~25mL"], "s": "4~6시간 간격 · 하루 4번까지", "u": "한 번", "w": 1, "r": [[6, 12, "6~11개월", "3~6mL", "7.9~9.9kg"], [12, 24, "12~23개월", "4~7mL", "10~11.9kg"], [24, 48, "만 2~3세", "5~9mL", "12~15.9kg"], [48, 72, "만 4~5세", "7~12mL", "16~20.9kg"], [72, 108, "만 6~8세", "9~17mL", "21~29.9kg"], [108, 132, "만 9~10세", "12.5~22mL", "30~37.9kg"], [132, 144, "만 11세", "16~25mL", "38~42.9kg"], [144, 156, "만 12세", "18~25mL", "43kg 이상"]], "a": 0, "p": [], "k": [7.9, 10.0, 12.0, 16.0, 21.0, 30.0, 38.0, 43.0]}, {"id": "champ", "n": "4개월부터 · 아프면 진료부터", "d": ["2.5mL", "3.5mL", "5mL", "7.5mL", "10mL", "12.5mL", "15mL", "20mL"], "s": "4~6시간 간격 · 하루 5번까지", "u": "한 번", "w": 1, "r": [[4, 7, "4~6개월", "2.5mL", "7~7.9kg"], [7, 24, "7~23개월", "3.5mL", "8~11.9kg"], [24, 48, "만 2~3세", "5mL", "12~15.9kg"], [48, 84, "만 4~6세", "7.5mL", "16~22.9kg"], [84, 108, "만 7~8세", "10mL", "23~29.9kg"], [108, 132, "만 9~10세", "12.5mL", "30~37.9kg"], [132, 144, "만 11세", "15mL", "38~42.9kg"], [144, 156, "만 12세", "20mL", "43kg 이상"]], "a": 1, "p": [["챔프시럽", 5], ["써스펜키즈시럽", 6]], "k": [7.0, 8.0, 12.0, 16.0, 23.0, 30.0, 38.0, 43.0]}, {"id": "coldpen", "n": "만 2세부터", "d": ["3.75mL (¾포)", "1포", "7.5mL (1½포)", "2포"], "s": "하루 3번 · 식후 30분", "u": "한 번", "w": 0, "r": [[24, 36, "만 2세", "¾포", ""], [36, 84, "만 3~6세", "1포", ""], [84, 132, "만 7~10세", "1½포", ""], [132, 180, "만 11~14세", "2포", ""]], "a": 0, "p": [], "k": []}, {"id": "cof", "n": "만 2세부터", "d": ["4mL", "5mL (1포)", "6.5mL", "10mL (2포)", "13mL"], "s": "4시간 간격 · 하루 6번까지", "u": "한 번", "w": 0, "r": [[24, 36, "만 2세", "4mL", ""], [36, 60, "만 3~4세", "5mL", ""], [60, 96, "만 5~7세", "6.5mL", ""], [96, 132, "만 8~10세", "10mL", ""], [132, 180, "만 11~14세", "13mL", ""]], "a": 0, "p": [], "k": []}, {"id": "nose", "n": "만 2세부터", "d": ["1포", "2포", "4포"], "s": "4~6시간 간격 · 하루 4번까지", "u": "한 번", "w": 1, "r": [[24, 72, "만 2~5세", "1포", "11~21kg"], [72, 144, "만 6~11세", "2포", "22~43kg"], [144, 216, "만 12세 이상", "4포", "44kg 이상"]], "a": 0, "p": [], "k": [11.0, 22.0, 44.0]}, {"id": "aller", "n": "만 2세부터", "d": ["1포", "2포"], "s": "하루 1번만", "u": "하루", "w": 0, "r": [[24, 144, "만 2~11세", "1포", "30kg 이상은 2포"], [144, 216, "만 12세 이상", "2포", ""]], "a": 0, "p": [], "k": []}, {"id": "baek", "n": "만 1세부터 · 아프면 진료부터", "d": ["2mL", "2.5mL", "3.5mL", "5mL", "6.5mL"], "s": "하루 3번 · 식후", "u": "한 번", "w": 0, "r": [[12, 36, "만 1~2세", "2mL", ""], [36, 60, "만 3~4세", "2.5mL", ""], [60, 96, "만 5~7세", "3.5mL", ""], [96, 132, "만 8~10세", "5mL", ""], [132, 180, "만 11~14세", "6.5mL", ""]], "a": 0, "p": [], "k": []}, {"id": "bena", "n": "만 1세부터 · 아프면 진료부터", "d": ["6mL", "7.5mL", "10mL (1포)", "15mL (1½포)", "20mL (2포)"], "s": "하루 3번", "u": "한 번", "w": 0, "r": [[12, 36, "만 1~2세", "6mL", ""], [36, 60, "만 3~4세", "7.5mL", ""], [60, 96, "만 5~7세", "10mL", ""], [96, 132, "만 8~10세", "15mL", ""], [132, 180, "만 11~14세", "20mL", ""]], "a": 0, "p": [], "k": []}, {"id": "star", "n": "만 3세부터", "d": ["½정", "1정", "1정", "2정"], "s": "먹이기 전에 먼저 상의", "u": "한 번", "w": 0, "r": [[36, 60, "만 3~4세", "½정", "하루 3번"], [60, 96, "만 5~7세", "1정", "하루 2번"], [96, 132, "만 8~10세", "1정", "하루 3번"], [132, 180, "만 11~14세", "2정", "하루 2번"]], "a": 0, "p": [], "k": []}, {"id": "happy", "n": "만 3세부터", "d": ["4mL (⅔포)", "1포", "8mL (1⅓포)"], "s": "타기 30분 전<br>4시간 간격 · 하루 3번까지", "u": "한 번", "w": 0, "r": [[36, 84, "만 3~6세", "⅔포", ""], [84, 132, "만 7~10세", "1포", ""], [132, 180, "만 11~14세", "1⅓포", ""]], "a": 0, "p": [], "k": []}]</script><script>var REC={"sub": [48, 125, 984, 35], "maxi": [32, 454, 321, 144], "champ": [379, 454, 321, 144], "aller": [727, 860, 321, 144], "nose": [379, 860, 321, 144]};</script><script>(function(){
+var M=JSON.parse(document.getElementById('meds').textContent),sel=document.getElementById('age'),$=function(q){return document.querySelector(q);};
+var kgi=document.getElementById('kg');
+// null = 안 씀, NaN = 잘못 씀
+function kg(){var t=kgi.value.trim().replace(',','.');if(!t)return null;if(!/^\d{1,3}(\.\d{0,2})?$/.test(t))return NaN;var v=parseFloat(t);return v>=2&&v<=120?v:NaN;}
+function hit(m,mo){return m.r.filter(function(r){return mo>=r[0]&&mo<r[1];})[0];}
+// 나이에 있을 법한 몸무게(허가표 구간의 0.7~1.5배). 벗어나면 오타로 보고 용량을 숨긴다.
+var FIT=[[4,4.9,12],[7,5.6,17.9],[24,8.4,23.9],[48,11.2,34.4],[84,16.1,52],[108,21,56.9],[132,26.6,64.4],[144,25,100]];
+function bad(mo,w){if(w===null)return false;if(w!==w)return true;var f=FIT.filter(function(x){return mo>=x[0];}).pop();return !!f&&(w<f[1]||w>f[2]);}
+// 나이 + 몸무게 → {r:줄, d:용량, note, warn}. 나이가 안 되면 몸무게와 상관없이 못 먹인다.
+function dose(m,mo,w){
+ var r=hit(m,mo),i,k;if(!r)return null;var o={r:r,d:m.d[m.r.indexOf(r)],note:r[4]},byw=m.k.length||(m.id==='aller'&&mo<144);
+ if(byw&&bad(mo,w))return {r:null,d:'몸무게를 다시 확인해 주세요',note:w===w?'나이와 몸무게가 많이 달라요':'예) 14.5',warn:1,chk:1};
+ if(m.k.length){
+  if(w===null){o.note=r[4]+' 기준. 몸무게를 넣어주세요';return o;}
+  for(k=-1,i=0;i<m.k.length;i++)if(w>=m.k[i])k=i;
+  if(k<0){return {r:null,d:m.id==='nose'?'약사와 먼저 상의':'진료 먼저',note:'몸무게가 '+m.k[0]+'kg보다 적어요',warn:1};}
+  o={r:m.r[k],d:m.d[k],note:'몸무게 '+(m.id==='nose'&&k<2?m.k[k+1]+'kg 미만':m.r[k][4])+' 용량'};
+  // 맥시부키즈시럽: 1회 0.4~0.6mL/kg(허가사항). 적은 쪽은 올림, 많은 쪽은 내림, 허가표 그 구간의 최대는 넘지 않게
+  if(m.id==='maxi'){var hi=Math.min(Math.floor(w*6+1e-6)/10,parseFloat(m.d[k].split('~')[1])),lo=Math.min(Math.ceil(w*4-1e-6)/10,18);o.d=lo+'~'+hi+'mL';o.note='1kg당 0.4~0.6mL로 계산';}
+  if(Math.abs(k-m.r.indexOf(r))>1){o.note+='<br>나이와 몸무게가 맞는지 한 번 더 확인하세요';o.warn=1;}
+ }else if(m.id==='aller'&&mo<144&&w!==null){o.d=w>=30?'2포':'1포';o.note=w>=30?'30kg 이상':'30kg 미만';}
+ return o;
+}
+// mL → 몇 포 (1포 mL가 다른 약끼리)
+function pouch(x,p){var n=Math.floor(x/p+1e-9),r=Math.round((x-n*p)*100)/100;return r===0?n+'포':r*2===p?(n||'')+'½포':n?n+'포 + '+r+'mL':'1포 중 '+r+'mL';}
+function paint(){
+ var mo=sel.value===''?null:+sel.value,nm=mo===null?'':sel.options[sel.selectedIndex].dataset.n,w=kg(),tip=$('#tip');
+ var er=w!==null&&(w!==w||(mo!==null&&bad(mo,w)));tip.className='tip'+(er?' warn':'');
+ tip.textContent=er?'몸무게를 다시 확인해 주세요. 예) 14.5':mo===null?(w!==null?'나이도 골라주세요.':''):w===null?'몸무게도 넣어주세요. 해열제, 코감기약, 알레르기약은 몸무게에 따라 양이 달라요.':'해열제, 코감기약, 알레르기약은 몸무게, 나머지는 나이 기준이에요.';
+ M.forEach(function(m){
+  var box=$('[data-mine="'+m.id+'"]'),o=mo===null?null:dose(m,mo,w),byw=o&&w!==null&&(m.k.length||(m.id==='aller'&&mo<144)),no=!o||!o.r;
+  box.className='mine'+(mo===null?'':no?' on no':' on');$('[data-med="'+m.id+'"]').classList.toggle('off',mo!==null&&!o);
+  box.innerHTML=mo===null?'':'<span>'+(byw&&!o.chk?w+'kg':nm)+(o&&!no?' · '+m.u:'')+'</span><strong'+(o&&o.d.length>5?' class="lg"':'')+'>'+(o?o.d:'아직 먹이지 마세요')+'</strong>'+(o?'':'<em>'+m.n+'</em>')+(o&&o.note?'<em'+(o.warn?' class="warn"':'')+'>'+o.note+'</em>':'')+(o&&!no&&m.p.length?'<ul class="po">'+m.p.map(function(q){return '<li>'+q[0]+' <b>'+pouch(parseFloat(o.d),q[1])+'</b></li>';}).join('')+'</ul>':'')+(m.a&&o&&!no&&mo<24?'<em class="warn">만 2세 미만은 먼저 의사나 약사와 상의하세요</em>':'');
+  document.querySelectorAll('[data-tb="'+m.id+'"] tr').forEach(function(t,i){t.classList.toggle('me',!!(o&&o.r&&m.r.indexOf(o.r)===i));});
+ });
+ document.querySelectorAll('[data-t]').forEach(function(e){var a=e.dataset.t.split(',').map(function(i){return M.filter(function(m){return m.id===i;})[0];});e.textContent=mo!==null&&a.every(function(m){return m&&!hit(m,mo);})?'아직 안 돼요':'';});
+ $('#open').textContent=mo===null?'몇 살부터인지 사진으로 저장하기':nm+(w!==null&&!er?' '+w+'kg':'')+' 용량 사진으로 저장하기';
+}
+kgi.addEventListener('input',paint);
+// 다른 아이로 바꾸면 앞 아이 몸무게를 지운다
+var last='';sel.addEventListener('change',function(){if(last&&last!==sel.value)kgi.value='';last=sel.value;paint();});paint();
+var v=$('#viewer'),im=$('#vimg'),msg=$('#vmsg'),f,job=0;
+function close(){v.classList.remove('open');document.body.style.overflow='';$('#open').focus();}
+function src(n){return 's_'+n+'.jpg';}
+function draw(url,mo,w){return new Promise(function(ok,no){var p=new Image();p.onerror=no;p.onload=function(){
+ var c=document.createElement('canvas'),x=c.getContext('2d'),F='"Pretendard Variable",Pretendard,"Apple SD Gothic Neo",sans-serif';c.width=1080;c.height=1920;x.drawImage(p,0,0,1080,1920);x.textBaseline='middle';
+ x.fillStyle='#06524C';x.fillRect(REC.sub[0],REC.sub[1],1000,REC.sub[3]);x.fillStyle='#CFECE7';x.font='600 29px '+F;x.textAlign='left';x.fillText(w+'kg 아이 기준 · 한 번에 먹이는 양 · 다른 아이는 다시 넣어주세요',REC.sub[0],REC.sub[1]+REC.sub[3]/2);
+ ['maxi','champ','aller','nose'].forEach(function(id){var m=M.filter(function(q){return q.id===id;})[0],o=dose(m,mo,w),b=REC[id];if(!o)return;
+  var h=b[0]+b[2]/2,t=(id==='aller'?'하루 ':'')+o.d;x.fillStyle='#fff';x.fillRect(b[0],b[1],b[2],b[3]);x.textAlign='center';x.fillStyle=o.r?'#00796C':'#CF3A27';x.font='800 '+(o.r?(t.length>5?40:50):30)+'px '+F;x.fillText(t,h,b[1]+32);
+  var n=[[o.note.replace(/^몸무게 /,'').split('<br>')[0],o.warn]];
+  if(o.r){n.push([m.s,0]);if(o.warn)n.push(['나이·몸무게 다시 확인',1]);else if(id==='maxi')n.push(['천식 있거나 앓았으면 금지',1]);else if(id==='champ'&&mo<24)n.push(['의사·약사와 먼저 상의',1]);}
+  x.font='600 21px '+F;n.forEach(function(l,i){x.fillStyle=l[1]?'#CF3A27':'#55706F';x.fillText(l[0],h,b[1]+76+i*25);});});
+ ok(c.toDataURL('image/jpeg',.9));};p.src=url;});}
+$('#open').addEventListener('click',function(){
+ var w=kg(),mo=sel.value===''?null:+sel.value,s=src(sel.value||'0');
+ if(w!==null&&(w!==w||(mo!==null&&bad(mo,w)))){kgi.focus();$('#tip').scrollIntoView({block:'center'});return;}
+ im.alt=mo===null?'아이 여행 상비약, 먹일 수 있는 나이':sel.options[sel.selectedIndex].dataset.n+' 아이 여행 상비약 용량';
+ msg.textContent='사진을 꾹 눌러도 저장돼요';v.classList.add('open');document.body.style.overflow='hidden';$('#vclose').focus();im.removeAttribute('src');f=null;var id=++job;$('#vsave').disabled=true;
+ if(mo===null||w===null){f=s;im.src=f;$('#vsave').disabled=false;return;}
+ msg.textContent='사진 만드는 중';
+ (document.fonts&&document.fonts.load?Promise.all(['600 22px "Pretendard Variable"','800 50px "Pretendard Variable"'].map(function(q){return document.fonts.load(q,'몸무게기준하루포약사의상의천식있거나앓았으면금지먹이지마세요시간간격번까지만나이다시확인진료먼저0123456789~mLkg·½');})).catch(function(){}):Promise.resolve()).then(function(){return draw(s,mo,w);}).then(function(u){if(id!==job)return;f=u;im.src=u;$('#vsave').disabled=false;msg.textContent='사진을 꾹 눌러도 저장돼요';}).catch(function(){if(id!==job)return;msg.textContent='사진을 못 만들었어요. 화면을 캡처해 주세요';});
+});
+$('#vclose').addEventListener('click',close);
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&v.classList.contains('open'))close();});
+$('#vsave').addEventListener('click',function(){
+ if(!f)return;
+ fetch(f).then(function(r){if(!r.ok)throw 0;return r.blob();}).then(function(b){
+  var x=new File([b],'찐약사_아이여행상비약.jpg',{type:'image/jpeg'});
+  if(navigator.canShare&&navigator.canShare({files:[x]}))return navigator.share({files:[x]}).catch(function(e){if(e&&e.name!=='AbortError')throw e;});
+  var u=URL.createObjectURL(x),a=document.createElement('a');a.href=u;a.download=x.name;document.body.appendChild(a);a.click();a.remove();setTimeout(function(){URL.revokeObjectURL(u);},4000);
+ }).catch(function(){msg.textContent='사진을 2~3초 꾹 눌러 저장해 주세요';});
+});
+})();
+</script></body></html>
